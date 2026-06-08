@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<PackAsTool>true</PackAsTool>
+		<ToolCommandName>pferra-localize</ToolCommandName>
+
+		<PackageId>PortoFerra.Localization.Tool</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>MikoFerra Software</Authors>
+		<Company>MikoFerra Software</Company>
+		<Description>Generates strongly typed localization key classes from RESX files.</Description>
+		<PackageTags>localization;resx;dotnet-tool;aspnetcore;strongly-typed</PackageTags>
+		<RepositoryUrl>https://github.com/tekinsoy76/PortoFerra.Localization.Tool</RepositoryUrl>
+		<PackageProjectUrl>https://mikoferra.com</PackageProjectUrl>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+</Project>
